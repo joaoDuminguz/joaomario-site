@@ -9,6 +9,7 @@ Uma página estática, sem framework e sem build no servidor:
 
 - `index.html`: a página;
 - `assets/media/`: as imagens e os vídeos das peças;
+- `assets/lang.js` e `assets/lang-en.js`: a versão em inglês (botão PT · EN; o dicionário também é gerado);
 - `assets/favicon.svg`, `CNAME`, `robots.txt`, `sitemap.xml`, `.nojekyll`.
 
 **Não edite o `index.html` à mão.** Ele é gerado fora deste repositório, a partir das peças originais, e é
